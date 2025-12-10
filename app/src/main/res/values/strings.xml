@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">SelfProject4_4</string>
+    <string name="label_start">선택을 시작하겠습니까?</string>
+    <string name="switch_start">시작함</string>
+    <string name="text_question">좋아하는 안드로이드 버전은?</string>
+    <string name="radio_oreo">오레오(8.0)</string>
+    <string name="radio_pie">파이(9.0)</string>
+    <string name="radio_q">Q(10.0)</string>
+    <string name="btn_exit">종료</string>
+    <string name="btn_reset">처음으로</string>
+    <string name="desc_img">안드로이드 이미지</string>
+</resources>
